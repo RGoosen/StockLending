@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stocklending", "Stocklending\Stocklending\Stocklending.csproj", "{5D4BCE1C-0DF2-411D-ABC8-06DAAD202D5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stocklending.Client", "Stocklending\Stocklending.Client\Stocklending.Client.csproj", "{12527A8C-39CA-443F-AF3D-E69F9D173020}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D4BCE1C-0DF2-411D-ABC8-06DAAD202D5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D4BCE1C-0DF2-411D-ABC8-06DAAD202D5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D4BCE1C-0DF2-411D-ABC8-06DAAD202D5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D4BCE1C-0DF2-411D-ABC8-06DAAD202D5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12527A8C-39CA-443F-AF3D-E69F9D173020}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12527A8C-39CA-443F-AF3D-E69F9D173020}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12527A8C-39CA-443F-AF3D-E69F9D173020}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12527A8C-39CA-443F-AF3D-E69F9D173020}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EABA6431-1C4E-416F-9CAB-968B0517FE56}
+	EndGlobalSection
+EndGlobal

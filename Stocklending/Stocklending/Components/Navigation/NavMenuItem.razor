@@ -1,0 +1,18 @@
+﻿<NavLink href="@Href" class="flex items-center px-4 py-3 rounded-md hover:bg-gray-700"
+         ActiveClass="bg-gray-800 text-white">
+
+    <span class="text-xl">@Icon</span>
+
+    @if (!Collapsed)
+    {
+        <span class="ml-3">@Text</span>
+    }
+
+</NavLink>
+
+@code {
+    [Parameter] public string Href { get; set; } = "/";
+    [Parameter] public string Icon { get; set; } = "📄";
+    [Parameter] public string Text { get; set; } = "Menu";
+    [Parameter] public bool Collapsed { get; set; } = false;
+}
